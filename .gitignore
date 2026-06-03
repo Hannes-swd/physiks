@@ -1,0 +1,16 @@
+build/
+vcpkg_installed/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+*.log
+physiks.db
+.vs/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.vcxproj.user
